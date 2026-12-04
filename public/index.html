@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PixelQuest | Objective-C RPG</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="game-container">
+        <header class="top-bar">
+            <div class="brand">
+                <span class="badge">OBJ-C ENGINE</span>
+                <h1>PixelQuest</h1>
+            </div>
+            <div class="stats">
+                <div class="stat-pill health">
+                    <span>HP</span>
+                    <strong id="hp-val">100</strong>
+                </div>
+                <div class="stat-pill gold">
+                    <span>GOLD</span>
+                    <strong id="gold-val">20</strong>
+                </div>
+            </div>
+        </header>
+
+        <main class="story-card">
+            <h2 id="scene-title">Loading Quest...</h2>
+            <p id="scene-story">Connecting to the Objective-C game engine...</p>
+            <div id="choices-container" class="choices"></div>
+        </main>
+
+        <footer class="inventory-bar">
+            <span class="inv-label">INVENTORY:</span>
+            <div id="inventory-list" class="inv-items"></div>
+        </footer>
+    </div>
+    <script src="app.js"></script>
+</body>
+
+</html>
